@@ -1,8 +1,8 @@
 import React from "react";
 import MasterLayout from "../masterLayout/MasterLayout";
 import Breadcrumb from "../components/Breadcrumb";
-import EmailLayer from "../components/EmailLayer";
-
+import CategoryLayer from "../components/CategoryLayer";
+// import EmailLayer from "../components/EmailLayer";
 
 const EmailPage = () => {
   return (
@@ -11,10 +11,10 @@ const EmailPage = () => {
       <MasterLayout>
 
         {/* Breadcrumb */}
-        <Breadcrumb title="Email" />
+        <Breadcrumb title="Categories" />
 
         {/* EmailLayer */}
-        <EmailLayer />
+        <CategoryLayer/>
 
 
       </MasterLayout>

@@ -14151,6 +14151,8 @@ td.fc-header-center {
 .auth-left {
   background: linear-gradient(90deg, #ecf0ff 0%, #fafbff 100%);
   width: 50%;
+  min-height: 100%;
+  object-fit: cover;
 }
 
 .auth-right {
